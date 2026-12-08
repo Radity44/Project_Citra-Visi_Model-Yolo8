@@ -1,0 +1,23 @@
+# Experiment B: Lightweight YOLOv8n + CBAM Attention
+experiment_name: exp_b_attention
+model: research_engine/attention/yolov8n_cbam.yaml
+pretrained_weights: yolov8n.pt
+data: data.yaml
+imgsz: 640
+epochs: 50
+batch: 4
+workers: 1
+allow_oom_fallback: false
+device: 0
+amp: true
+cache: false
+seed: 42
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.0005
+project: research_engine/checkpoints
+name: exp_b_attention
+exist_ok: true
+save: true
+plots: true

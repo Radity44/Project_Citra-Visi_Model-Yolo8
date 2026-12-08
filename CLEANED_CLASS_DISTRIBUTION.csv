@@ -1,0 +1,5 @@
+class_id,class_name,train_objects,valid_objects,test_objects,total_objects,object_pct,train_images,valid_images,test_images,total_images,image_pct
+0,BacterialLeafBlight,21946,797,1167,23910,30.97,2388,85,116,2589,25.4
+1,BrownSpot,7341,292,286,7919,10.26,2404,99,101,2604,25.55
+2,RiceBlast,38805,1459,1624,41888,54.25,2361,96,106,2563,25.15
+3,HealthyRiceLeaf,3243,138,114,3495,4.53,2268,91,77,2436,23.9

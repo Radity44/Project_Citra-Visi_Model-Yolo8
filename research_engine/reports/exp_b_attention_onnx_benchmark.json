@@ -1,0 +1,14 @@
+{
+  "weights": "research_engine/checkpoints/exp_b_attention/weights/best.pt",
+  "onnx_path": "research_engine\\checkpoints\\exp_b_attention\\weights\\best.onnx",
+  "benchmark": {
+    "benchmark_environment": "Laptop CPU (ONNXRuntime CPUExecutionProvider \u2014 simulasi edge)",
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "onnx_size_mb": 11.799,
+    "latency_ms_per_img": 35.195,
+    "fps": 28.41
+  }
+}

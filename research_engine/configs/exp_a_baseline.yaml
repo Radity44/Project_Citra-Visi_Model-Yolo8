@@ -1,0 +1,21 @@
+# Experiment A: Baseline YOLOv8n (Fair Hardware-Safe Config)
+experiment_name: exp_a_baseline
+model: yolov8n.pt
+data: data.yaml
+imgsz: 640
+epochs: 50
+batch: 4
+workers: 2
+device: 0
+amp: true
+cache: false
+seed: 42
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.0005
+project: research_engine/checkpoints
+name: exp_a_baseline
+exist_ok: true
+save: true
+plots: true

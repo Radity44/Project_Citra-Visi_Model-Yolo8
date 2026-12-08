@@ -1,0 +1,30 @@
+{
+  "checkpoint": "research_engine\\checkpoints\\exp_a_baseline\\weights\\best.pt",
+  "split": "test",
+  "model_size_mb": 6.207,
+  "parameters": 3138732,
+  "gflops": 8.753,
+  "metrics": {
+    "precision": 0.5494,
+    "recall": 0.53522,
+    "mAP50": 0.53544,
+    "mAP50_95": 0.30961,
+    "ap50_per_class": {
+      "BacterialLeafBlight": 0.16516,
+      "BrownSpot": 0.75279,
+      "RiceBlast": 0.3858,
+      "HealthyRiceLeaf": 0.83801
+    },
+    "ap50_95_per_class": {
+      "BacterialLeafBlight": 0.08467,
+      "BrownSpot": 0.28869,
+      "RiceBlast": 0.1725,
+      "HealthyRiceLeaf": 0.69259
+    }
+  },
+  "laptop_inference_benchmark": {
+    "environment": "Laptop (CPU)",
+    "latency_ms_per_img": 264.323,
+    "fps": 3.78
+  }
+}

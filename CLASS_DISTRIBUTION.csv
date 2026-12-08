@@ -1,0 +1,9 @@
+class_id,class_name,train_objects,valid_objects,test_objects,total_objects,object_pct,train_images,valid_images,test_images,total_images,image_pct
+0,BacterialLeafBlight,19036,674,1019,20729,26.63,1395,45,63,1503,7.34
+1,BrownSpot,7344,292,284,7920,10.17,2405,99,100,2604,12.71
+2,HealthyRiceLeaf,24,0,0,24,0.03,12,0,0,12,0.06
+3,LeafFolder,956,32,23,1011,1.3,132,8,6,146,0.71
+4,NeckBlast,5926,241,257,6424,8.25,2390,104,100,2594,12.66
+5,RiceBlast,37508,1390,1551,40449,51.96,2127,84,95,2306,11.26
+6,RiceTungro,39,2,3,44,0.06,36,2,3,41,0.2
+7,SheathBlight,1146,53,46,1245,1.6,579,28,27,634,3.09

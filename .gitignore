@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets & large references (keep local)
+Dataset/
+dataset_working/
+Jurnal/
+
+# Experiment weights & heavy artifacts
+artifacts/weights/*.pt
+artifacts/weights/*.onnx
+artifacts/weights/*.engine
+artifacts/logs/
+research_engine/checkpoints/*_init.pt
+research_engine/checkpoints/*/weights/last.pt
+research_engine/checkpoints/*/weights/*.onnx
+yolov8n.pt
+runs/
+
+# Frontend & local runtime DB/history
+web_app/frontend/node_modules/
+web_app/frontend/dist/
+web_app/riceleaf.db
+web_app/assets/history/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

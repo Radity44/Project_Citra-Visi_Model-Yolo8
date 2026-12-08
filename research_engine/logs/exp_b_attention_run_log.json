@@ -1,0 +1,28 @@
+{
+  "experiment_name": "exp_b_attention",
+  "config_path": "research_engine/configs/exp_b_attention.yaml",
+  "used_batch_size": 4,
+  "used_workers": 1,
+  "resource_before": {
+    "disk_free_gb": 112.79,
+    "disk_total_gb": 474.72,
+    "ram_total_gb": 11.71,
+    "ram_available_gb": 0.1,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0,
+    "vram_allocated_mb": 0.0,
+    "vram_reserved_mb": 0.0
+  },
+  "resource_after": {
+    "disk_free_gb": 115.69,
+    "disk_total_gb": 474.72,
+    "ram_total_gb": 11.71,
+    "ram_available_gb": 1.85,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0,
+    "vram_allocated_mb": 90.4,
+    "vram_reserved_mb": 230.0
+  }
+}

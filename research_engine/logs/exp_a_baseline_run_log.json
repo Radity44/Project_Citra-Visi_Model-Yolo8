@@ -1,0 +1,27 @@
+{
+  "experiment_name": "exp_a_baseline",
+  "config_path": "research_engine/configs/exp_a_baseline.yaml",
+  "used_batch_size": 4,
+  "resource_before": {
+    "disk_free_gb": 115.05,
+    "disk_total_gb": 474.72,
+    "ram_total_gb": 11.71,
+    "ram_available_gb": 1.33,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0,
+    "vram_allocated_mb": 0.0,
+    "vram_reserved_mb": 0.0
+  },
+  "resource_after": {
+    "disk_free_gb": 106.87,
+    "disk_total_gb": 474.72,
+    "ram_total_gb": 11.71,
+    "ram_available_gb": 1.03,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0,
+    "vram_allocated_mb": 92.44,
+    "vram_reserved_mb": 240.0
+  }
+}

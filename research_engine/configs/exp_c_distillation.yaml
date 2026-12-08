@@ -1,0 +1,21 @@
+# Experiment C: YOLOv8n + CBAM + Knowledge Distillation (Teacher: YOLOv8m)
+experiment_name: exp_c_distillation
+student_model: research_engine/attention/yolov8n_cbam.yaml
+student_pretrained: yolov8n.pt
+teacher_checkpoint: research_engine/checkpoints/exp_d_teacher/weights/best.pt
+data: data.yaml
+nc: 4
+imgsz: 640
+epochs: 50
+batch: 4
+workers: 2
+amp: true
+seed: 42
+lr0: 0.001
+weight_decay: 0.0005
+temperature: 2.0
+alpha_det: 1.0
+beta_feat: 0.5
+gamma_logit: 0.5
+checkpoint_dir: research_engine/checkpoints/exp_c_distillation/weights
+log_dir: research_engine/logs/exp_c_distillation

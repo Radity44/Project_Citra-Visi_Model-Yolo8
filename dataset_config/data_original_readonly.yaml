@@ -1,0 +1,18 @@
+# Konfigurasi Referensi Dataset Asli (READ-ONLY)
+# Jangan gunakan langsung untuk training sebelum konversi poligon->bbox & pembersihan leakage pada working copy.
+
+path: ../Dataset/RiceLeafDiseaseDetection.v4i.yolov8
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 8
+names:
+  - BacterialLeafBlight
+  - BrownSpot
+  - HealthyRiceLeaf
+  - LeafFolder
+  - NeckBlast
+  - RiceBlast
+  - RiceTungro
+  - SheathBlight
