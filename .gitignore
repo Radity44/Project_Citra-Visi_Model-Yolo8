@@ -13,22 +13,23 @@ Dataset/
 dataset_working/
 Jurnal/
 
-# Experiment weights & heavy artifacts
+# Frontend dependencies & build
+web_app/frontend/node_modules/
+web_app/frontend/dist/
+
+# Local runtime DB & uploaded history images
+web_app/riceleaf.db
+web_app/assets/history/
+
+# Redundant intermediate weights & Ultralytics runs
+runs/
+yolov8n.pt
+research_engine/checkpoints/*_init.pt
+research_engine/checkpoints/*/weights/last.pt
 artifacts/weights/*.pt
 artifacts/weights/*.onnx
 artifacts/weights/*.engine
 artifacts/logs/
-research_engine/checkpoints/*_init.pt
-research_engine/checkpoints/*/weights/last.pt
-research_engine/checkpoints/*/weights/*.onnx
-yolov8n.pt
-runs/
-
-# Frontend & local runtime DB/history
-web_app/frontend/node_modules/
-web_app/frontend/dist/
-web_app/riceleaf.db
-web_app/assets/history/
 
 # IDE & OS
 .vscode/
